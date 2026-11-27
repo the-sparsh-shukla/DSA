@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/create-target-array-in-the-given-order">1389. Create Target Array in the Given Order</a></h2><h3>Easy</h3><hr><p>1389. Create Target Array in the Given Order</p>
