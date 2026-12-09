@@ -1,0 +1,11 @@
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+# Java
+*.class
+# OS
+.DS_Store
+Thumbs.db
