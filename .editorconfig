@@ -1,15 +1,3 @@
-root = true
+# Pair Extraordinaire
 
-[*]
-charset = utf-8
-end_of_line = lf
-insert_final_newline = true
-trim_trailing_whitespace = true
-indent_style = space
-indent_size = 4
-
-[*.java]
-indent_size = 4
-
-[*.md]
-trim_trailing_whitespace = false
+Co-authored with Rishank Kumar (mrrishank91-Jaat).
