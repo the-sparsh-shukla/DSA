@@ -1,83 +1,72 @@
-# DSA
-
-> A curated collection of Data Structures and Algorithms solutions for interview preparation.
->
-> Built from consistent practice, pattern recognition, and clean problem-solving.
-
 <div align="center">
 
-![LeetCode](https://img.shields.io/badge/LeetCode-Practice%20Repo-f89f1b?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-DSA%20%2B%20Interview%20Prep-0f172a?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Growing%20Collection-16a34a?style=for-the-badge)
+# 📈 DSA — LeetCode Solutions in Java
+
+### Consistent pattern-based problem solving for technical interviews
+
+<p>
+<img src="https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/LeetCode-Practice-f89f1b?style=for-the-badge" alt="LeetCode" />
+<img src="https://img.shields.io/badge/Format-LeetHub-v3-0f172a?style=for-the-badge" alt="LeetHub" />
+<img src="https://img.shields.io/badge/License-Open%20for%20learning-16a34a?style=for-the-badge" alt="License" />
+</p>
+
+<p>
+<strong>Sparsh Shukla</strong> · Institute of Engineering & Technology
+</p>
+
+<p>
+<a href="#-features">Features</a> · <a href="#-getting-started">Getting Started</a> · <a href="#-project-structure">Project Structure</a> · <a href="#-learning-path">Learning Path</a>
+</p>
 
 </div>
 
 ---
 
-## Overview
+## ✨ Features
 
-This repository tracks my Data Structures and Algorithms journey for coding interviews.
-It is organized to make revision fast, problem patterns easy to revisit, and progress simple to measure.
+- 🎯 Curated LeetCode collection organized by pattern for fast revision
+- 📁 One folder per problem in LeetHub style (e.g. `0066-plus-one`)
+- 🧩 Covers Arrays, Strings, Hashing, Two Pointers, Stack, Linked List, Binary Search, Trees, Heaps, Graphs, DP, Greedy
+- ⚡ Clean Java implementations with complexity notes in each README
+- 🔁 Consistency-focused — daily practice, revision-friendly layout
 
-### What this repo emphasizes
+## 🧰 Tech Stack
 
-- Consistent practice over time
-- Pattern-based problem solving
-- Clean and readable implementations
-- Complexity analysis and optimization
-- Interview-focused revision
-
----
-
-## Progress Snapshot
-
-| Metric | Status |
+| Area | Details |
 |---|---|
-| Problems Solved | Growing |
-| Topics Covered | Arrays, Strings, Hashing, Two Pointers, Stack, Queue, Linked List, Binary Search, Trees, Heaps, Graphs, Recursion, Backtracking, Dynamic Programming, Greedy |
-| Difficulty Mix | Easy, Medium, Hard |
-| Latest Focus | Strengthening core patterns |
-| Last Updated | April 2026 |
+| Language | Java |
+| Platform | LeetCode |
+| Sync Tool | LeetHub v3 |
+| Format | Problem-by-problem folders |
 
----
+## 🚀 Getting Started
 
-## Highlights
+```bash
+git clone https://github.com/the-sparsh-shukla/DSA.git
+cd DSA
+```
 
-<div align="center">
+Browse by pattern:
 
-| Problem Solving | Revision | Growth |
-|---|---|---|
-| Track solved questions topic-wise | Revisit patterns quickly | Build interview confidence |
+- `0001-two-sum` — Arrays
+- `0020-valid-parentheses` — Stack
+- And many more in topic folders / LeetHub numbering
 
-</div>
+Each folder contains the Java solution + problem README.
 
----
+## 📁 Project Structure
 
-## Repository Structure
+```text
+DSA/
+├── 0001-two-sum/
+├── 0020-valid-parentheses/
+├── 0066-plus-one/
+├── … (one folder per problem, LeetHub naming)
+└── README.md
+```
 
-Solutions are organized by problem folder using LeetHub naming style.
-
-Example:
-
-- `0066-plus-one`
-
-As the repository grows, it will continue to include structured solutions across:
-
-- Arrays and Strings
-- Hashing and Two Pointers
-- Stack and Queue
-- Linked List
-- Binary Search
-- Trees and BST
-- Heaps and Priority Queue
-- Graphs
-- Recursion and Backtracking
-- Dynamic Programming
-- Greedy
-
----
-
-## Learning Path
+## 🗺️ Learning Path
 
 1. Arrays and Strings
 2. Hashing and Two Pointers
@@ -91,55 +80,16 @@ As the repository grows, it will continue to include structured solutions across
 10. Dynamic Programming
 11. Greedy
 
----
+## 📄 License
 
-## Why This Repo Exists
-
-This repository is a personal interview-preparation log designed to help with:
-
-- Building consistency through regular practice
-- Tracking growth over time
-- Creating a structured revision resource
-- Preparing effectively for technical interviews
+Open for learning and reference. Built for interview preparation and personal revision.
 
 ---
 
-## Tech Stack
+<div align="center">
 
-- Platform: LeetCode
-- Sync Tool: LeetHub v3
-- Language: Based on submissions
-- Format: Problem-by-problem solution folders
+**Made by Sparsh Shukla · Institute of Engineering & Technology**
 
----
+⭐ Star the repo if you find it useful!
 
-## Suggested Tracking Fields
-
-If you want to make this repo even more useful, you can track:
-
-- Total solved questions
-- Easy / Medium / Hard split
-- Topic-wise counts
-- Current streak
-- Most recent revision date
-- Best topics
-- Weak topics
-
----
-
-## Contribution
-
-This is a personal interview-prep repository, but suggestions and improvements are welcome through pull requests.
-
----
-
-## Connect
-
-- GitHub: https://github.com/the-sparsh-shukla
-
----
-
-## License
-
-Open for learning and reference.
-If you want formal open-source licensing, you can add an MIT License.
+</div>
