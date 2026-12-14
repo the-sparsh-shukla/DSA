@@ -16,10 +16,30 @@
 </p>
 
 <p>
-<a href="#-features">Features</a> · <a href="#-getting-started">Getting Started</a> · <a href="#-project-structure">Project Structure</a> · <a href="#-learning-path">Learning Path</a>
+<a href="#-features">Features</a> · <a href="#-daily-updation-log">Daily Updation</a> · <a href="#-getting-started">Getting Started</a> · <a href="#-project-structure">Project Structure</a> · <a href="#-learning-path">Learning Path</a>
 </p>
 
 </div>
+
+---
+
+## 📅 Daily Updation Log
+
+> This is where the daily LeetCode updations live — one new problem every day in Java, pushed the same day as its own commit. The profile README stays clean; the full log is here in the repo.
+
+**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **197 solved** — 142 Easy / 54 Medium / 1 Hard (as of 14 Dec 2026) · **DSA repo:** **333 commits**
+
+| Date | LeetCode (Java) | DSA on GitHub |
+|---|---|---|
+| **10 Dec push** | 412 Fizz Buzz + 57 backfill | **58 questions = 58 commits** — one question, one commit |
+| **11 Dec push** | 383 Ransom Note (Easy, Java) | **1 question = 1 commit** — `0383-ransom-note` |
+| **11 Dec badge run** | 42 accepted in Java — latest 2542 Maximum Subsequence Score (Medium) | **42 questions = 42 commits** — `1768-merge-strings-alternately` … `2542-maximum-subsequence-score` |
+| **12 Dec push** | 704 Binary Search (Easy, Java) | **1 question = 1 commit** — `0704-binary-search` |
+| **13 Dec push** | 1844 Replace All Digits with Characters (Easy, Java) | **1 question = 1 commit** — `1844-replace-all-digits-with-characters` |
+| **14 Dec push** | 387 First Unique Character in a String (Easy, Java) | **1 question = 1 commit** — `0387-first-unique-character-in-a-string` |
+| **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
+
+No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
 
 ---
 
