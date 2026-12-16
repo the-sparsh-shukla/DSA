@@ -27,7 +27,7 @@
 
 > This is where the daily LeetCode updations live — one new problem every day in Java, pushed the same day as its own commit. The profile README stays clean; the full log is here in the repo.
 
-**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **198 solved** — 143 Easy / 54 Medium / 1 Hard (as of 15 Dec 2026) · **DSA repo:** **336 commits** (335 after the 389 solution push, + this README update)
+**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **199 solved** — 144 Easy / 54 Medium / 1 Hard (as of 16 Dec 2026) · **DSA repo:** **338 commits** (337 after the 409 solution push, + this README update)
 
 | Date | LeetCode (Java) | DSA on GitHub |
 |---|---|---|
@@ -38,6 +38,7 @@
 | **13 Dec push** | 1844 Replace All Digits with Characters (Easy, Java) | **1 question = 1 commit** — `1844-replace-all-digits-with-characters` |
 | **14 Dec push** | 387 First Unique Character in a String (Easy, Java) | **1 question = 1 commit** — `0387-first-unique-character-in-a-string` |
 | **15 Dec push** | 389 Find the Difference (Easy, Java) | **1 question = 1 commit** — `0389-find-the-difference` |
+| **16 Dec push** | 409 Longest Palindrome (Easy, Java) | **1 question = 1 commit** — `0409-longest-palindrome` |
 | **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
 
 No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
