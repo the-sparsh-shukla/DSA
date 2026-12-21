@@ -27,7 +27,7 @@
 
 > This is where the daily LeetCode updations live — one new problem every day in Java, pushed the same day as its own commit. The profile README stays clean; the full log is here in the repo.
 
-**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **203 solved** — 148 Easy / 54 Medium / 1 Hard (as of 20 Dec 2026) · **DSA repo:** **346 commits** (345 after the 401 solution push, + this README update)
+**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **204 solved** — 149 Easy / 54 Medium / 1 Hard (as of 21 Dec 2026) · **DSA repo:** **348 commits** (347 after the 455 solution push, + this README update)
 
 | Date | LeetCode (Java) | DSA on GitHub |
 |---|---|---|
@@ -43,6 +43,7 @@
 | **18 Dec push** | 461 Hamming Distance (Easy, Java) | **1 question = 1 commit** — `0461-hamming-distance` |
 | **19 Dec push** | 1961 Check If String Is a Prefix of Array (Easy, Java) | **1 question = 1 commit** — `1961-check-if-string-is-a-prefix-of-array` |
 | **20 Dec push** | 401 Binary Watch (Easy, Java) | **1 question = 1 commit** — `0401-binary-watch` |
+| **21 Dec push** | 455 Assign Cookies (Easy, Java) | **1 question = 1 commit** — `0455-assign-cookies` |
 | **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
 
 No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
