@@ -27,7 +27,7 @@
 
 > This is where the daily LeetCode updations live — one new problem every day in Java, pushed the same day as its own commit. The profile README stays clean; the full log is here in the repo.
 
-**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **205 solved** — 150 Easy / 54 Medium / 1 Hard (as of 22 Dec 2026) · **DSA repo:** **350 commits** (349 after the 3545 solution push, + this README update)
+**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **206 solved** — 151 Easy / 54 Medium / 1 Hard (as of 23 Dec 2026) · **DSA repo:** **352 commits** (351 after the 404 solution push, + this README update)
 
 | Date | LeetCode (Java) | DSA on GitHub |
 |---|---|---|
@@ -45,6 +45,7 @@
 | **20 Dec push** | 401 Binary Watch (Easy, Java) | **1 question = 1 commit** — `0401-binary-watch` |
 | **21 Dec push** | 455 Assign Cookies (Easy, Java) | **1 question = 1 commit** — `0455-assign-cookies` |
 | **22 Dec push** | 3545 Minimum Deletions for At Most K Distinct Characters (Easy, Java) | **1 question = 1 commit** — `3545-minimum-deletions-for-at-most-k-distinct-characters` |
+| **23 Dec push** | 404 Sum of Left Leaves (Easy, Java) | **1 question = 1 commit** — `0404-sum-of-left-leaves` |
 | **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
 
 No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
