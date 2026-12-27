@@ -27,7 +27,7 @@
 
 > This is where the daily LeetCode updations live — one new problem every day in Java, pushed the same day as its own commit. The profile README stays clean; the full log is here in the repo.
 
-**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **209 solved** — 154 Easy / 54 Medium / 1 Hard (as of 26 Dec 2026) · **DSA repo:** **358 commits** (357 after the 459 solution push, + this README update)
+**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **210 solved** — 155 Easy / 54 Medium / 1 Hard (as of 27 Dec 2026) · **DSA repo:** **360 commits** (359 after the 463 solution push, + this README update)
 
 | Date | LeetCode (Java) | DSA on GitHub |
 |---|---|---|
@@ -49,6 +49,7 @@
 | **24 Dec push** | 2011 Final Value of Variable After Performing Operations (Easy, Java) | **1 question = 1 commit** — `2011-final-value-of-variable-after-performing-operations` |
 | **25 Dec push** | 441 Arranging Coins (Easy, Java) | **1 question = 1 commit** — `0441-arranging-coins` |
 | **26 Dec push** | 459 Repeated Substring Pattern (Easy, Java) | **1 question = 1 commit** — `0459-repeated-substring-pattern` |
+| **27 Dec push** | 463 Island Perimeter (Easy, Java) | **1 question = 1 commit** — `0463-island-perimeter` |
 | **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
 
 No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
