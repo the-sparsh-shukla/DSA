@@ -27,7 +27,7 @@
 
 > This is where the daily LeetCode updations live — one new problem every day in Java, pushed the same day as its own commit. The profile README stays clean; the full log is here in the repo.
 
-**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **213 solved** — 156 Easy / 55 Medium / 2 Hard (as of 30 Dec 2026) · **DSA repo:** **364 commits** (363 after the 2053 solution push, + this README update)
+**LeetCode:** [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) · **Progress:** **214 solved** — 157 Easy / 55 Medium / 2 Hard (as of 31 Dec 2026) · **DSA repo:** **366 commits** (365 after the 1791 solution push, + this README update)
 
 | Date | LeetCode (Java) | DSA on GitHub |
 |---|---|---|
@@ -53,6 +53,7 @@
 | **28 Dec push** | 3964 Minimum Lights to Illuminate a Road (Medium, Java) — Daily Challenge, mirrored here 30 Dec | **1 question = 1 commit** — `3964-minimum-lights-to-illuminate-a-road` |
 | **29 Dec push** | 3530 Maximum Profit from Valid Topological Order in DAG (Hard, Java) — Daily Challenge, mirrored here 30 Dec | **1 question = 1 commit** — `3530-maximum-profit-from-valid-topological-order-in-dag` |
 | **30 Dec push** | 2053 Kth Distinct String in an Array (Easy, Java) — Daily Challenge | **1 question = 1 commit** — `2053-kth-distinct-string-in-an-array` |
+| **31 Dec push** | 1791 Find Center of Star Graph (Easy, Java) — Daily Challenge | **1 question = 1 commit** — `1791-find-center-of-star-graph` |
 | **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
 
 No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
